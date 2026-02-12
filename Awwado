@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Awwadooo 💕</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9ec4, #ff4f81);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  color: white;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  width: 90%;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.yes {
+  background: white;
+  color: #ff4f81;
+}
+
+.force {
+  background: #ff2e63;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Hiii awwadoooooooo 💖</h1>
+  <p>How are u today?</p>
+
+  <button class="yes" onclick="goodChoice()">Yes I'm fineeee</button>
+  <button class="force" onclick="forceChoice()">Be finnnnnnnne غصببب</button>
+</div>
+
+<script>
+function goodChoice() {
+  alert("Good 😌 I like that energy 💕");
+}
+
+function forceChoice() {
+  alert("You ARE fine now. I decided 😤💗");
+}
+</script>
+
+</body>
+</html>
